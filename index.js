@@ -4,7 +4,7 @@ const express = require('express');
 const https = require('https');
 
 const APPID = process.env.WX_APPID || 'wx9cc40f372b9a4440';
-const SECRET = process.env.WX_APPSECRET || '';
+const SECRET = process.env.WX_APPSECRET || '649d5ce03cddeb73d2fda6e80f838bfe';
 const ENV_ID = process.env.TCB_ENV || 'cloud1-d0gh0mw9n5743731e';
 const FN_NAME = process.env.FN_NAME || 'agentApi';
 

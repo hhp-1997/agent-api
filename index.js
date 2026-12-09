@@ -24,7 +24,7 @@ let tokenCache = { value: '', expire: 0 };
 
 function httpsGetJson(url) {
   return new Promise((resolve, reject) => {
-    https.get(url, (r) => {
+    https.get(url, { rejectUnauthorized: false }, (r) => {
       let buf = '';
       r.on('data', (c) => { buf += c; });
       r.on('end', () => {
@@ -39,6 +39,7 @@ function httpsPostJson(url, payload) {
     const body = JSON.stringify(payload);
     const u = new URL(url);
     const req = https.request({
+      rejectUnauthorized: false,
       hostname: u.hostname,
       path: u.pathname + u.search,
       method: 'POST',

@@ -1,0 +1,15 @@
+{
+  "name": "wuyouyi-cloudrun-api",
+  "version": "1.0.0",
+  "description": "物有一记 代理端中转服务",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
